@@ -1,0 +1,6 @@
+[submodule "Domino_Front"]
+	path = Domino_Front
+	url = https://github.com/RachadQ/Domino_Front.git
+[submodule "Domino_Back"]
+	path = Domino_Back
+	url = https://github.com/RachadQ/Domino_Back.git
